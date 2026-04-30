@@ -55,26 +55,26 @@ export default function RegisterForm() {
     };
 
     return (
-        <div className="w-full max-w-5xl overflow-hidden rounded-3xl border border-red-100 bg-white shadow-xl shadow-red-100/60">
+        <div className="w-full max-w-5xl overflow-hidden rounded-3xl border border-blue-100 bg-white shadow-xl shadow-blue-100/60">
             <div className="grid md:grid-cols-[0.95fr_1.45fr]">
-                <section className="bg-linear-to-br from-red-900 via-red-800 to-red-700 p-8 text-white">
+                <section className="bg-linear-to-br from-blue-900 via-blue-700 to-blue-500 p-8 text-white">
                     <h1 className="text-2xl font-bold leading-tight">
                         Form Registrasi Event
                     </h1>
                     <p className="text-sm text-white-500 gap-2 mt-2">
-                        Silakan lengkapi data dengan benar dan teliti. Pastikan semua informasi sudah sesuai sebelum mengirimkan formulir. Jika terdapat kesalahan, Anda dapat mengatur ulang dan mengisi kembali data.
+                        Mohon lengkapi seluruh data dengan teliti. Periksa kembali informasi yang anda berikan sebelum mengirimkan formulir. Jika ditemukan kesalahan, silakan isi ulang dengan data yang sudah diperbaiki.
                     </p>
                 </section>
 
                 <form onSubmit={handleSubmit(onSubmit)} className="space-y-4 p-8">
                     <h2 className="text-xl font-bold text-slate-800">Form Registrasi Event</h2>
                     <p className="-mt-2 text-sm text-slate-500">
-                        Lengkapi formulir berikut sesuai dengan data yang valid..
+                        Lengkapi formulir berikut sesuai dengan data yang valid.
                     </p>
                 <InputText
                     label="Nama Lengkap"
                     name="nama"
-                    placeholder="Contoh: Happy Citra Lestari"
+                    placeholder="Contoh: Alfian Farros Alfarisi"
                     register={register}
                     error={errors.nama?.message}
                 />
@@ -83,7 +83,7 @@ export default function RegisterForm() {
                     label="Email"
                     name="email"
                     type="email"
-                    placeholder="Contoh: happycitralestari0@gmail.com"
+                    placeholder="Contoh: alfianfarros@gmail.com"
                     register={register}
                     error={errors.email?.message}
                 />
